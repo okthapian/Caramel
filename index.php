@@ -10,6 +10,7 @@
 define('BASE_PATH', __DIR__);
 
 // Load core system files
+require_once BASE_PATH . '/system/Lang.php';
 require_once BASE_PATH . '/system/View.php';
 require_once BASE_PATH . '/system/Route.php';
 
